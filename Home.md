@@ -9,6 +9,7 @@ Gillar游戏所有研发团队（包括Letters团队，Scents团队，Boggle团�
 ### [2.程序规范](https://github.com/passiony/gillar_wiki/wiki/程序规范)
 
 * [2.1命名规范](https://github.com/passiony/gillar_wiki/wiki/命名规范)
+* [2.2git使用规范](https://github.com/passiony/gillar_wiki/wiki/git 使用规范)
 
 ### [3.策划规范](https://github.com/passiony/gillar_wiki/wiki/策划规范)
 
