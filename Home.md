@@ -30,5 +30,6 @@ Gillar游戏所有研发团队（包括Letters团队，Scents团队，Boom团队
 #### [5.Lua优化](https://github.com/passiony/gillar_wiki/wiki/Lua优化)
 
 ## 五.例会分享
-##### [1.周会分享](https://github.com/passiony/gillar_wiki/wiki/Lua优化)
-##### [2.分享课题目录](https://github.com/passiony/gillar_wiki/wiki/Lua优化)
+#### [1.周会分享](https://github.com/passiony/gillar_wiki/wiki/周会分享)
+#### [2.分享课题目录](https://github.com/passiony/gillar_wiki/wiki/分享课题目录)
+
