@@ -2,12 +2,16 @@
 
 ### 一.项目规范
 
-* [1.QA规范](https://github.com/passiony/gillar_wiki/wiki/QA规范)
-* [2.程序规范](https://github.com/passiony/gillar_wiki/wik/程序规范)
-  * [2.1命名规范](https://github.com/passiony/gillar_wiki/wik/命名规范)
-* [3.策划规范](https://github.com/passiony/gillar_wiki/wik/策划规范)
-* [4.美术规范](https://github.com/passiony/gillar_wiki/wik/美术规范)
-* [5.手机分辨率大全](https://github.com/passiony/gillar_wiki/wik/手机分辨率大全)
+* [1.程序规范](https://github.com/passiony/gillar_wiki/wiki/程序规范)
+* [2.命名规范](https://github.com/passiony/gillar_wiki/wiki/命名规范)
+* [3.git使用规范](https://github.com/passiony/gillar_wiki/wiki/git使用规范)
+* [4.QA测试规范](https://github.com/passiony/gillar_wiki/wiki/QA规范)
+* [5.策划规范](https://github.com/passiony/gillar_wiki/wiki/策划规范)
+* [6.美术规范](https://github.com/passiony/gillar_wiki/wiki/美术规范)
+* [7.手机分辨率大全](https://github.com/passiony/gillar_wiki/wiki/手机分辨率大全)
+
+
+
 
 ### 二.SDK接入文档
 
