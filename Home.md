@@ -5,11 +5,13 @@ Gillar游戏所有研发团队（包括Letters团队，Scents团队，Boom团队
 ## 一.项目规范
 #### [1.程序规范](https://github.com/passiony/gillar_wiki/wiki/程序规范)
 #### [2.命名规范](https://github.com/passiony/gillar_wiki/wiki/命名规范)
-#### [3.git使用规范](https://github.com/passiony/gillar_wiki/wiki/git使用规范)
+#### [3.Git使用规范](https://github.com/passiony/gillar_wiki/wiki/git使用规范)
 #### [4.QA测试规范](https://github.com/passiony/gillar_wiki/wiki/QA规范)
 #### [5.策划规范](https://github.com/passiony/gillar_wiki/wiki/策划规范)
 #### [6.美术规范](https://github.com/passiony/gillar_wiki/wiki/美术规范)
 #### [7.手机分辨率大全](https://github.com/passiony/gillar_wiki/wiki/手机分辨率大全)
+#### [8.CodeReview规范](https://github.com/passiony/gillar_wiki/wiki/CodeReview规范)
+
 
 ## 二.SDK接入文档
 #### [1.FB登录](https://github.com/passiony/gillar_wiki/wiki/FB登录)
